@@ -1,0 +1,12 @@
+.git
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.exe
+/url-shortener

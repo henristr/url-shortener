@@ -1,0 +1,13 @@
+services:
+  url-shortener:
+    image: henristr/url-shortener
+    env_file:
+      - .env
+    ports:
+      - "${PORT:-8001}:${PORT:-8001}"
+    volumes:
+      - url-data:/data
+    restart: unless-stopped
+
+volumes:
+  url-data:
